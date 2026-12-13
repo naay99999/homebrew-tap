@@ -1,4 +1,14 @@
-# homebrew-tap (archived)
+# homebrew-tap
+
+## kwad
+
+Review and clear out files on macOS, one approved change at a time. See https://github.com/naay99999/kwad
+
+```bash
+brew install naay99999/tap/kwad
+```
+
+## ney (no longer published here)
 
 ney is no longer published to Homebrew. Install or update with:
 
